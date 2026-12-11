@@ -1,0 +1,10 @@
+[package]
+name = "palette_array_u16"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+default = []
+extra_checks = []
+
+[dependencies]
