@@ -1,5 +1,5 @@
 [package]
-name = "palette_array_u16"
+name = "palette_array"
 version = "0.1.0"
 edition = "2024"
 
